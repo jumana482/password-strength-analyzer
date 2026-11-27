@@ -76,7 +76,7 @@ Password Strength Report
 
 === Password Strength Checker ===
 
-Enter a password to check: **********
+Enter a password to check: Jumana@123
 
 --- Password Analysis ---
 
